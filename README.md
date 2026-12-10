@@ -1,8 +1,8 @@
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
 ### DATE: 10-10-2026
 
-## Name: THARUN SRIDHAR
-## RegNo: 212223230230
+### Name: THARUN SRIDHAR
+### RegNo: 212223230230
 
 ### AIM: 
   To Create Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform preprocessing

@@ -1,5 +1,9 @@
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
-### DATE: 
+### DATE: 10-10-2026
+
+## Name: THARUN SRIDHAR
+## RegNo: 212223230230
+
 ### AIM: 
   To Create Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform preprocessing
 ### PROCEDURE: 
@@ -53,6 +57,7 @@ rainy,75.0,80.0,false,yes
 8) Click on edit button which shows employee table on weka.
 
 ### OUTPUT:
+<img width="1520" height="906" alt="image" src="https://github.com/user-attachments/assets/ad622aea-4f52-4b49-84b3-762536cb155d" />
 
 
 
@@ -75,6 +80,8 @@ rainy,75.0,80.0,false,yes
 14) Click on the Edit button, it shows a new Weather Table on Weka.
 
 ### OUTPUT:
+<img width="1513" height="907" alt="image" src="https://github.com/user-attachments/assets/fd6a2ca4-bf5c-4c47-a365-4ecba33204ff" />
+
 
 ### 2) Remove -> Pre-Processing Technique:
 
@@ -91,6 +98,8 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table on Weka.
 
 ### OUTPUT:
+<img width="1517" height="910" alt="image" src="https://github.com/user-attachments/assets/d269cbe5-fbe9-469a-a863-a5ac49bfe08c" />
+
 
 ### Normalize -> Pre-Processing Technique:
 
@@ -107,5 +116,8 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table with normalized values on Weka.
 
 ### OUTPUT:
+<img width="1507" height="907" alt="image" src="https://github.com/user-attachments/assets/8f435b23-f9f0-45eb-8025-06f0dffad74b" />
+
+
 ### RESULT: 
-  Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
+Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
